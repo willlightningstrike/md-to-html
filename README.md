@@ -151,6 +151,4 @@ md-to-html/
     modern-fintech.md
 ```
 
-## License
 
-MIT
